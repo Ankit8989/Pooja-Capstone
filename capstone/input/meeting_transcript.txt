@@ -1,0 +1,14 @@
+Meeting Transcript - Planning Session
+Date: 2024-01-15
+
+Attendees: Team lead, Dev, QA
+
+Summary:
+- Discussed project deadlines. We need to meet Q1 deadlines. March 15 is the target for first release.
+- RAG implementation: use local vector store, no cloud. ChromaDB + sentence-transformers agreed.
+- Memory: persist conversation and user preferences. Add PII guardrail before storing.
+- Next steps: build Streamlit UI, run evals to compare baseline vs full pipeline.
+
+Action items:
+- Dev: wire up RAG and multi-agent orchestrator
+- QA: add eval cases for factual_from_context and preference_ack

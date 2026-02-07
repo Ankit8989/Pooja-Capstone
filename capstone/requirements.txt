@@ -1,0 +1,26 @@
+# Second Brain Capstone - Minimal deps to avoid pip backtracking
+# Use: conda activate base && pip install -r requirements.txt
+
+# Pydantic AI: slim + Google + MCP (optional MCP server for input-folder tools)
+pydantic-ai-slim[google,mcp]>=1.50.0
+mcp>=1.0.0
+pydantic>=2.0,<3
+
+# Evals
+pydantic-evals>=0.0.14
+
+# RAG - local
+chromadb>=0.4.22
+sentence-transformers>=2.2.0,<3.0
+
+# OTEL
+opentelemetry-api>=1.20.0
+opentelemetry-sdk>=1.20.0
+opentelemetry-exporter-otlp>=1.20.0
+
+# UI
+streamlit>=1.28.0
+
+# Utils
+python-dotenv>=1.0.0
+httpx>=0.25.0

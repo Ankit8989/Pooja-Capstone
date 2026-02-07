@@ -1,0 +1,16 @@
+Project Notes - Second Brain Capstone
+
+Key deadlines:
+- Q1 deliverables due March 15
+- Team agreed on March 15 for the first milestone
+- Final demo: April 1
+
+Tech stack:
+- Pydantic AI with Gemini
+- ChromaDB for RAG, sentence-transformers for embeddings
+- Streamlit UI, OTEL for observability
+- Data stored locally in data/
+
+Preferences to remember:
+- Prefer concise answers
+- Like dark mode for UIs
