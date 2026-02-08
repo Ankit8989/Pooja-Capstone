@@ -2,6 +2,8 @@
 
 Multi-agent “second brain” with **Pydantic AI**, **RAG**, **memory**, **PII guardrails**, **Pydantic Evals**, **OTEL** observability, and optional **MCP**. Uses **Gemini** and runs with a **Streamlit** UI. Data is stored **locally**.
 
+**End-to-end workflow:** See **[WORKFLOW.md](WORKFLOW.md)** for a full transcript of how input is added and how the app works from start to finish.
+
 ## Requirements
 
 - Python 3.10+
